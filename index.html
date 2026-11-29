@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Favour Orisakwe Chidimma | Professional Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8fc;--panel:#ffffff;--panel2:#e4eef7;--line:#cfdeea;--blue:#1f5fd6;--teal:#0b7a74;--slate:#4f6579;--white:#0b1f33;--ink2:#27435c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font:400 17px/1.65 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(243,248,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;color:var(--slate);font-weight:500;font-size:15px;padding:8px 14px;border-radius:99px}
+nav a:hover{color:var(--white)}
+nav a.on{background:var(--blue);color:#fff}
+nav .brand{color:var(--white);font:800 18px "Bricolage Grotesque",sans-serif;margin-right:auto;padding-left:0}
+section.v{display:none;padding:56px 0 90px}
+section.v.on{display:block}
+.hero h1{font-size:clamp(40px,8.5vw,92px);font-weight:800;letter-spacing:-.03em}
+.hero h1 span{display:block;color:var(--teal)}
+.tag{color:var(--slate);font-weight:700;font-size:15px;margin:0 0 16px}
+.lead{font-size:clamp(18px,2.4vw,22px);max-width:62ch;color:var(--ink2);margin:24px 0 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:44px 0}
+.stat{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:20px}
+.stat b{display:block;font:800 clamp(30px,4vw,40px) "Bricolage Grotesque",sans-serif;color:var(--white)}
+.stat:nth-child(odd) b{color:var(--teal)}
+.stat small{color:var(--slate);font-size:14px;line-height:1.4;display:block;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{display:block;text-decoration:none;color:var(--white);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--teal);transform:translateY(-3px)}
+.card h3{font-size:24px;margin-bottom:8px}
+.card p{margin:0;color:var(--slate);font-size:15px}
+.card.big{background:var(--blue);border-color:var(--blue);color:#fff}
+.card.big p{color:#e6f0ff}
+.pg h2{font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-.025em;margin-bottom:18px}
+.pg h3{font-size:clamp(24px,3.4vw,32px);margin:52px 0 16px}
+.pg h4{font-size:20px;margin-bottom:6px}
+.pg p{max-width:68ch;color:var(--ink2)}
+.note{background:var(--panel);border-left:5px solid var(--teal);border-radius:0 16px 16px 0;padding:22px 26px;margin:28px 0}
+.note.b{border-color:var(--blue)}
+.note h4{margin-bottom:10px}
+ul{padding-left:20px;margin:10px 0}
+li{margin:7px 0;max-width:72ch;color:var(--ink2)}
+li::marker{color:var(--teal)}
+strong{color:var(--white)}
+.role{background:var(--panel);border:1px solid var(--line);border-radius:18px;margin:14px 0;padding:0}
+.role summary{cursor:pointer;padding:22px 26px;list-style:none}
+.role summary::-webkit-details-marker{display:none}
+.role summary h4{font-size:22px}
+.role summary span{color:var(--slate);font-size:15px}
+.role summary::after{content:"+";float:right;font:700 26px/1 sans-serif;color:var(--teal);margin-top:-44px}
+.role[open] summary::after{content:"\2212"}
+.role .in{padding:0 26px 22px}
+.tools{color:var(--slate);font-size:14px;border-top:1px solid var(--line);padding-top:12px;margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chips span{background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--ink2)}
+.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:99px;margin:6px 8px 6px 0}
+.btn.alt{background:transparent;color:var(--white);border:2px solid var(--blue)}
+.btn:hover{filter:brightness(1.1)}
+blockquote{margin:0 0 20px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,4vw,40px)}
+blockquote p{font:500 clamp(19px,2.6vw,25px)/1.45 "Bricolage Grotesque",sans-serif;color:var(--white);max-width:none;margin:0 0 14px}
+blockquote footer{color:var(--slate);font-size:15px;margin-top:20px}
+blockquote footer b{display:block;color:var(--teal);font-size:18px}
+.sample{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.sample .k{color:var(--teal);font-weight:700;font-size:14px;margin-bottom:6px}
+.sample p{font-size:15px;flex:1}
+footer.site{border-top:1px solid var(--line);color:var(--slate);font-size:14px;padding:26px 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:560px){body{font-size:16px}.role summary::after{margin-top:-40px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+<a class="brand" href="#home">Favour O. Chidimma</a>
+<a href="#customer-success">Customer Success</a>
+<a href="#project-management">Project Management</a>
+<a href="#marketing-content">Marketing &amp; Content</a>
+<a href="#leaders">What Leaders Say</a>
+<a href="#contact">Contact</a>
+</div></nav>
+
+<main class="wrap">
+
+<section class="v hero" id="home">
+<p class="tag">Professional portfolio</p>
+<h1>Favour Orisakwe <span>Chidimma</span></h1>
+<p class="lead">Customer success, marketing and content, and project coordination. I combine customer insight, strategy and relationship management to improve engagement, coordinate impactful projects and drive business growth.</p>
+<div class="stats">
+<div class="stat"><b>3 → 500+</b><small>monthly feedback responses across 10 outlets in five months</small></div>
+<div class="stat"><b>95</b><small>NPS recorded for Yin Yang Express (90 for Ice Cream Factory)</small></div>
+<div class="stat"><b>30%</b><small>faster complaint resolution</small></div>
+<div class="stat"><b>₦6M–₦8M+</b><small>event revenue per brand activation</small></div>
+</div>
+<div class="grid">
+<a class="card big" href="#customer-success"><h3>Customer Success</h3><p>Onboarding, retention, CSAT and NPS systems, and the case study behind an Operational Efficiency Award.</p></a>
+<a class="card" href="#project-management"><h3>Project Management</h3><p>Community initiatives, brand partnerships and activations, coordinated across teams.</p></a>
+<a class="card" href="#marketing-content"><h3>Marketing &amp; Content</h3><p>Campaign videos, event coverage and brand storytelling.</p></a>
+<a class="card" href="#leaders"><h3>What Leaders Say</h3><p>Recommendations from former managers.</p></a>
+<a class="card" href="#contact"><h3>Contact</h3><p>Open to opportunities and collaborations.</p></a>
+</div>
+</section>
+
+<section class="v pg" id="customer-success">
+<h2>Customer Success</h2>
+<p>I am a Customer Success professional with over three years of experience building customer relationships, improving satisfaction and driving engagement across career services, hospitality and e-commerce.</p>
+<p>My work includes building customer feedback processes, tracking CSAT and NPS, managing complaints and improving service delivery through data-driven insights and clear communication.</p>
+<div class="note"><h4>Selected achievements</h4><ul>
+<li><strong>Customer feedback:</strong> grew responses from 3 to 200–500+ across 10 outlets within five months.</li>
+<li><strong>Complaint management:</strong> cut resolution time by 30% through better tracking and resolution processes.</li>
+<li><strong>Customer satisfaction:</strong> set up CSAT and NPS tracking to find service gaps. Recorded NPS of 90 for Ice Cream Factory and 95 for Yin Yang Express.</li></ul></div>
+
+<h3>Professional experience</h3>
+<details class="role" open><summary><h4>Customer Success Specialist, CV Unlocked</h4><span>Canada (Remote) · March 2026 – Present</span></summary><div class="in"><ul>
+<li>Manage end-to-end client onboarding: account setup, documentation and expectation alignment.</li>
+<li>Primary point of contact for clients, keeping communication and relationships consistent.</li>
+<li>Run daily job applications to client preferences, with accuracy and consistency.</li>
+<li>Hold one-on-one career consultations to assess goals, experience and job search challenges.</li>
+<li>Work with resume writers and application associates for seamless delivery.</li>
+<li>Maintain client trackers and documentation for data accuracy and workflow visibility.</li>
+<li>Give proactive progress updates and milestone tracking, and respond promptly to concerns and feedback.</li>
+<li>Manage subscription lifecycles (renewals, retention, continuity) and support upsell opportunities.</li>
+<li>Oversee structured offboarding and documentation closure.</li></ul>
+<div class="tools">Tools: Zoho Workplace, Google Workspace, Slack, GoHighLevel CRM, Tally Forms, Calendly, Payable</div></div></details>
+
+<details class="role" open><summary><h4>Customer Success Lead, Pinnahfoods Limited</h4><span>Lagos, Nigeria (Hybrid) · January 2025 – February 2026 · Promoted from Customer Success Officer</span></summary><div class="in"><ul>
+<li>Worked with marketing on four brand activations (Ecobank +234 Art Fair, Oja Oge, Adire, GTCO Food &amp; Drink Festival), contributing to ₦6M–₦8M+ per event.</li>
+<li>Reduced complaint resolution time by 30% by streamlining escalation workflows.</li>
+<li>Coordinated CSR communications and initiatives reaching over 100 beneficiaries.</li>
+<li>Managed more than six service channels: Instagram, WhatsApp, Glovo, Chowdeck, GoCaby, WooCommerce and Google Business Profile.</li>
+<li>Monitored the experience on third-party platforms and websites, and escalated technical and application issues.</li>
+<li>Turned customer feedback into insights that shaped targeted marketing campaigns.</li>
+<li>Led the Instax Camera partnership to a 30% conversion rate and higher brand visibility.</li>
+<li>Generated leads, found event partnership opportunities and onboarded three third-party partners in one year.</li>
+<li>Built a feedback culture: 3 to 200–500+ monthly responses across 10 outlets in five months.</li>
+<li>Implemented CSAT and NPS tracking where none existed, and started customer data tracking for better visibility into history and behaviour.</li>
+<li>Analysed feedback trends to inform service quality and operational decisions.</li></ul>
+<div class="tools">Tools: Zoho Workplace, Google Workspace, Pitch, WooCommerce, Vendor Hubs, Seerbit, Odoo CRM</div></div></details>
+
+<details class="role"><summary><h4>Customer Success Officer, Pinnahfoods Limited</h4><span>August 2024 – December 2024</span></summary><div class="in"><ul>
+<li>Achieved 80%+ NPS and 90%+ CSAT, with an average complaint resolution time of three hours.</li>
+<li>Established company-wide Customer Success Review sessions to track service performance, satisfaction and efficiency.</li>
+<li>Improved retention and loyalty through proactive engagement.</li>
+<li>Gave real-time support across digital platforms with a four-minute average response time.</li>
+<li>Analysed feedback across six or more platforms to find recurring issues and improvements.</li>
+<li>Aligned internal teams on communication about promotions and service updates.</li></ul>
+<div class="tools">Tools: Zoho Workplace, Google Workspace, Notion, WooCommerce, Vendor Hubs, Odoo CRM</div></div></details>
+
+<details class="role"><summary><h4>Hub Representative, Doveline Network (Jumia NG)</h4><span>Lagos, Nigeria (On-site) · December 2022 – April 2024</span></summary><div class="in"><ul>
+<li>Increased customer revisit rates by 40% through engagement and follow-up.</li>
+<li>Maintained 90% inventory accuracy, managing parcel intake, tracking and records.</li>
+<li>Followed up with customers in person to improve parcel pickup rates.</li>
+<li>Kept daily sales and operational records.</li></ul>
+<div class="tools">Tools: Microsoft Office (Excel, Word), Gmail, Google Meet, Jumia Hub Web, Jumia Pay</div></div></details>
+
+<h3>Case study: customer feedback and service improvement</h3>
+<p class="tag" style="margin-bottom:0">Pinnahfoods Limited · Google Forms, Glovo, Chowdeck, Google Business Profile, Instagram</p>
+<div class="note b"><h4>The challenge</h4>
+<p>When I joined, there was no structured way to collect, analyse or act on customer feedback. There was no review process for recurring complaints, and no tracking of CSAT, NPS or complaint resolution time.</p></div>
+<h4>My approach</h4>
+<ul>
+<li><strong>Built a feedback culture:</strong> introduced Google Forms as a structured channel across the company’s 10 outlets.</li>
+<li><strong>Started company-wide Customer Success Reviews:</strong> complaints, trends and service gaps were discussed with the relevant teams for accountability.</li>
+<li><strong>Tracked experience metrics:</strong> CSAT, NPS and complaint resolution time.</li>
+<li><strong>Analysed feedback across channels:</strong> Google Business Profile, Glovo, Chowdeck, Instagram and more, and shared insights in each review.</li></ul>
+<div class="stats">
+<div class="stat"><b>3 → 500+</b><small>feedback responses across 10 outlets in five months</small></div>
+<div class="stat"><b>−30%</b><small>complaint resolution time</small></div>
+<div class="stat"><b>90 / 95</b><small>NPS for Ice Cream Factory / Yin Yang Express</small></div>
+<div class="stat"><b>80+</b><small>CSAT across brands</small></div></div>
+<div class="note"><h4>Business recognition</h4><p>These improvements contributed to Pinnahfoods receiving an Operational Efficiency Award at the 2025 Chowdeck Vendor Summit.</p>
+<a class="btn" href="https://share.google/5pLIw4jtv8fUyNWbY" target="_blank" rel="noopener">View award and recognition</a></div>
+<p>Projects I supported alongside this work are on the <a href="#project-management">Project Management page</a>.</p>
+</section>
+
+<section class="v pg" id="project-management">
+<h2>Project Management &amp; Coordination</h2>
+<p>I support and coordinate cross-functional projects across customer experience, marketing, brand partnerships and corporate social responsibility: stakeholder communication, activity coordination, documentation, execution support and monitoring outcomes.</p>
+<div class="chips"><span>Planning &amp; execution support</span><span>Cross-functional collaboration</span><span>Stakeholder communication</span><span>Documentation &amp; reporting</span><span>Event &amp; activity coordination</span><span>Timeline &amp; deliverable tracking</span><span>Partnership &amp; vendor coordination</span><span>Monitoring outcomes</span></div>
+
+<h3>Project Haliyat · Community impact initiative</h3>
+<p>An initiative to improve access to education and safe transportation for students and teachers in underserved riverine communities.</p>
+<ul><li>Led the construction of a boat providing safe, free daily transportation for students and teachers.</li><li>Supported coordination, execution and communication across four riverine communities.</li></ul>
+<div class="note"><h4>Impact</h4><ul><li>Safe, reliable and free school transportation.</li><li>Over 100 beneficiaries across four riverine communities.</li></ul>
+<a class="btn alt" href="https://businessday.ng/brands-advertising/article/pinnah-foods-partners-with-the-destiny-trust-to-support-vulnerable-children-in-nigeria/" target="_blank" rel="noopener">Read the BusinessDay coverage</a></div>
+
+<h3>Back to School Initiative · Community outreach</h3>
+<p>Outreach supporting primary school children in Bogije with essential educational materials ahead of the school year.</p>
+<ul><li>Supported coordination and communication of the outreach.</li><li>Contributed to distributing school bags, stationery and other learning supplies.</li></ul>
+<div class="note"><h4>Impact</h4><p>Helped provide essential learning materials to children in Bogije and improved access to basic educational resources.</p></div>
+
+<h3>Instax Camera Campaign · Brand partnership and activation</h3>
+<p>A seasonal partnership between Pinnahfoods and Instax Camera to drive engagement and sales through a Valentine’s promotion.</p>
+<ul><li>Coordinated the partnership and supported campaign execution.</li><li>Contributed to promotional activities, customer engagement and converting interest into purchases.</li></ul>
+<div class="note"><h4>Impact</h4><p><strong>50+ purchases in three days</strong> with a <strong>30% conversion rate</strong>.</p></div>
+
+<h3>Brand Activations &amp; Partnerships · Marketing and customer engagement</h3>
+<p>Planning and execution support for four major activations to grow brand visibility, deepen engagement and support business growth.</p>
+<ul><li>Coordinated with marketing teams, internal teams and external partners on event execution.</li><li>Supported promotions and on-ground brand experiences, and gathered customer feedback to inform engagement strategy.</li></ul>
+<div class="chips"><span>Ecobank +234 Art Fair</span><span>Ecobank Oja Oge</span><span>Ecobank Adire</span><span>GTCO Food &amp; Drink Festival</span></div>
+<div class="note"><h4>Business impact</h4><p>Activations associated with event revenue of approximately <strong>₦6 million to ₦8 million+</strong> per event.</p></div>
+</section>
+
+<section class="v pg" id="marketing-content">
+<h2>Marketing &amp; Content Creation</h2>
+<p>Content and communication materials for brand campaigns, corporate events, partnerships and customer engagement: social media content, campaign communications, event coverage and promotional storytelling.</p>
+<h3>Selected content samples</h3>
+<div class="grid">
+<div class="sample"><div class="k">Emotional storytelling · Corporate video</div><h4>Pinnahfoods Mother’s Day Appreciation Campaign</h4><p>A Mother’s Day video where Pinnahfoods employees share personal messages of appreciation for their mothers. Authentic stories created an emotional connection and a personal touch for the company’s celebration.</p><a class="btn" href="https://drive.google.com/file/d/1FWqN2jf3WYtQwDvBwDKpu39VUoRYSTet/view?usp=drivesdk" target="_blank" rel="noopener">Watch video</a></div>
+<div class="sample"><div class="k">Brand collaboration · Event coverage</div><h4>The Ice Cream Factory x Lagos Motor Boat Club</h4><p>Coverage of the Mother’s Day celebration at LMBC, where The Ice Cream Factory brought its signature scoops of happiness and strengthened brand engagement through an experiential activation.</p><a class="btn" href="https://drive.google.com/file/d/1tv_J7A-46XDVkiE_D_Nt_qUKEi40UUyt/view?usp=drivesdk" target="_blank" rel="noopener">Watch coverage</a></div>
+<div class="sample"><div class="k">Brand partnership · Event coverage</div><h4>The Ice Cream Factory x Nile Cinema</h4><p>Coverage of the partnership at the RMD movie premiere, with product sampling and customer engagement creating a memorable brand experience.</p><a class="btn" href="https://drive.google.com/file/d/1Y7q3FM-7Ezva8NTgOmZnRYH1Gwb5ylbW/view?usp=drivesdk" target="_blank" rel="noopener">Watch coverage</a></div>
+<div class="sample"><div class="k">Behind the scenes · Brand marketing</div><h4>Product photography shoot</h4><p>Behind-the-scenes moments with the marketing team, showing the creative process behind brand content production.</p><a class="btn" href="https://drive.google.com/file/d/1g8Ufa3h69vV-RZvi2S9u3lA2MNxRcKPX/view?usp=drivesdk" target="_blank" rel="noopener">View sample</a></div>
+</div>
+<div class="note"><h4>Explore the full content portfolio</h4><p>A broader collection of brand campaigns, event coverage, behind-the-scenes content, promotional videos and corporate storytelling.</p>
+<a class="btn" href="https://drive.google.com/drive/folders/1vwD5vlPtQes2qEwipVLGw4bH0u8NIEXP" target="_blank" rel="noopener">View full content portfolio</a></div>
+</section>
+
+<section class="v pg" id="leaders">
+<h2>What Leaders Say</h2>
+<p>A few words from people I’ve had the opportunity to work with and learn from.</p>
+<blockquote><p>“Favour is proactive, dependable, and highly committed to delivering excellent stakeholder experiences.</p><p>She consistently demonstrated strong relationship management and project coordination skills, taking ownership of key initiatives, including partnerships and CSR-related projects, with professionalism and attention to detail.”</p>
+<footer><b>Yvonne Adewumi Esq.</b>Senior Brands and Marketing Manager · Former Manager, Pinnahfoods Limited · June 8, 2026<br><br><a href="https://www.linkedin.com/recs/received/?senderId=yvonne-adewumi-esq-373bba158" target="_blank" rel="noopener">View LinkedIn recommendation</a></footer></blockquote>
+<blockquote><p>“Favour is highly reliable, detail-oriented, and consistently demonstrates a strong sense of ownership in her work.</p><p>Whether it’s customer experience, onboarding, or partnership management, she approaches every task with clarity, structure, and a genuine commitment to delivering value.”</p>
+<footer><b>Ifeoluwa Oyeyemi</b>Growth Marketing Manager · Former Manager, Pinnahfoods Limited · April 4, 2026<br><br><a href="https://www.linkedin.com/recs/received/?senderId=ifeoluwa-oyeyemi-6a88b5214" target="_blank" rel="noopener">View LinkedIn recommendation</a></footer></blockquote>
+</section>
+
+<section class="v pg" id="contact">
+<h2>Let’s talk</h2>
+<p>I’m open to opportunities, professional collaborations and conversations around customer success, marketing and project coordination. Reach out through any channel below.</p>
+<p style="margin-top:28px">
+<a class="btn" href="mailto:orisakwefavourchidimma@gmail.com">Email me</a>
+<a class="btn alt" href="http://linkedin.com/in/favour-orisakwe-a81817364" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn alt" href="https://drive.google.com/file/d/1Ogk8OcsyjYQiRBKbf4_bxCI0y4SW6Kbl/view?usp=drivesdk" target="_blank" rel="noopener">View my résumé</a></p>
+<p style="color:var(--slate)">orisakwefavourchidimma@gmail.com</p>
+</section>
+
+</main>
+<footer class="site"><div class="wrap">Favour Orisakwe Chidimma · Professional portfolio</div></footer>
+
+<script>
+(function(){
+  var ids=["home","customer-success","project-management","marketing-content","leaders","contact"];
+  function show(){
+    var h=(location.hash||"").replace("#","");
+    if(ids.indexOf(h)<0)h="home";
+    ids.forEach(function(id){
+      document.getElementById(id).classList.toggle("on",id===h);
+    });
+    var links=document.querySelectorAll("nav a:not(.brand)");
+    for(var i=0;i<links.length;i++){
+      var on=links[i].getAttribute("href")==="#"+h;
+      links[i].classList.toggle("on",on);
+      if(on)links[i].setAttribute("aria-current","page");else links[i].removeAttribute("aria-current");
+    }
+    window.scrollTo(0,0);
+  }
+  window.addEventListener("hashchange",show);
+  show();
+})();
+</script>
+</body>
+</html>
